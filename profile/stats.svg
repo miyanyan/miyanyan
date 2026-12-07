@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">miyan&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 41, Total Commits  (last year) : 292, Total PRs: 292, Total Issues: 67, Contributed to (last year): 23</desc>
+        <desc id="descId">Total Stars Earned: 41, Total Commits  (last year) : 318, Total PRs: 299, Total Issues: 67, Contributed to (last year): 23</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 81.95375092927101;
+        stroke-dashoffset: 80.5557724435847;
       }
     }
   
@@ -184,7 +184,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >292</text>
+      >318</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >292</text>
+      >299</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
